@@ -1,6 +1,6 @@
 
 import Home from './pages/Home'
-import ProductDetail from './pages/ProductDetail'
+import ProductCard from './pages/ProductCard'
 import { Routes, Route, Link } from 'react-router-dom'
 
 function App() {
