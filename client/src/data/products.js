@@ -1,7 +1,8 @@
 export const products = [
-  { id: 1, name: "Wireless Headphones", price: 49.99, image: "...", description: "..." },
-  { id: 2, name: "Coffee Mug", price: 12.5, image: "...", description: "..." },
-  { id: 3,name: "Earphones", price: 20.00, image: "...", description: "..." },
-  { id: 4, name: "Trimmer", price: 120.99, image: "...", description: "..." },
-  { id: 5, name: "Hair straightener", price: 200.00, image: "...", description: "..." }
+  { id: 1, name: "Wireless Headphones", price: 49.99, image: "https://img.drz.lazcdn.com/static/np/p/2cf3f3883848ff4b3d16035e52f0d2c8.png_720x720q80.png", description: "Experience high-quality audio with the BN66 Wireless Headphones, designed to deliver an immersive listening experience with superior sound, extended battery life, and all-day comfort." },
+  { id: 2, name: "Coffee Mug", price: 12.5, image: "https://femora.in/cdn/shop/files/FMBNNSHBLKMRL_1.jpg?v=1719041481", description: "Light Weight, Food Grade, Chip Resistant, Lead & Cadmium Free, Environment Friendly."
+   },
+  { id: 3,name: "Earphones", price: 20.00, image: "https://i5.walmartimages.com/seo/Beats-Flex-All-Day-Wireless-Earphones-Beats-Black_eb2eac02-a223-4c6d-ab91-d8c104853e8a.160a20ad2af7cbb1281aba785eb08f52.jpeg", description: "Perfect for individuals who enjoy casual listening without requiring high-end audio quality, offering convenience and portability." },
+  { id: 4, name: "Trimmer", price: 120.99, image: "https://zebronics.com/cdn/shop/products/ZEB-HT104-pic1.jpg?v=1635335844&width=2048", description: " Corded Trimmer, Ultra-Close T-Blade, Bump-Free Mens Hair Cutting Kit, 9686-300" },
+  { id: 5, name: "Hair straightener", price: 200.00, image: "https://cdn11.bigcommerce.com/s-tgrcca6nho/images/stencil/1280w/products/8006/17463/hair-style-hp8321__07334.1738933580.jpg", description: "Philips Hair Styler / HP8321Features:Ceramic Tourmaline platesLong plates (100mm) for fast and easy straightening210°C professional high heat for perfect resultsFast heat up time, ready to use in 60 secondsClosing lock to close the handle for easy and safe storageUniversal voltageSwivel cord to prevent tangled wiresShiny and frizz-free hair1." }
 ]

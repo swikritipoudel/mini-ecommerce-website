@@ -13,7 +13,7 @@ function ProductDetail(){
         <div>
         <h2>{product.name}</h2>
         <img src={product.image} alt="No image" />
-        <h3>{product.price}</h3>
+        <h3>Price: ${product.price}</h3>
         <p>{product.description}</p>
         </div>
     )
