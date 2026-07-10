@@ -6,7 +6,6 @@ export function CartProvider({children}){
     const [cartItems, setcartItems] = useState([])
 
     function addToCart(product){
-          console.log("Adding:", product.name);
         setcartItems((prev)=>[...prev, product])
     }
 

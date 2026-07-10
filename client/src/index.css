@@ -1,3 +1,8 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -83,4 +88,25 @@ body {
 
 img{
   height: 200px;
+}
+
+.cont h2{
+  margin: 1em;
+}
+
+.cart{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 2em;
+}
+
+.cart img{
+  height: 50px;
+}
+
+.text{
+  padding: 0;
+  margin: 0;
 }
