@@ -8,11 +8,11 @@ function App() {
 
   return (
     <>
-    <div>
+    <div> 
       <nav>
         <Link to="/">Home</Link>
         {" | "}
-        <Link to="/product/123">Sample Product</Link>
+        <Link to="/product/123"></Link>
          {" | "}
         <Link to="/cart">Cart</Link>
       </nav>

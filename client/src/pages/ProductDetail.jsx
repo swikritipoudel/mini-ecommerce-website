@@ -8,7 +8,7 @@ function ProductDetail(){
     if (!product){
         return <h2>Product not found</h2>
     }
-
+ 
     return (
         <div>
         <h2>{product.name}</h2>

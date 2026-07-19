@@ -1,10 +1,11 @@
-import { createContext, useState, useContext } from "react";
+import { createContext, useState, useContext, useEffect } from "react";
 
 const CartContext = createContext()
 
 export function CartProvider({children}){
     const [cartItems, setcartItems] = useState(()=>{
     const stored =  localStorage.getItem('cartItems')
+    return stored ? JSON.parse(stored) : []
     })
 
      useEffect(() => {
@@ -16,7 +17,7 @@ export function CartProvider({children}){
     }
 
     return (
-        <CartContext.Provider value= {{ cartItems, addToCart}}>
+        <CartContext.Provider value={{ cartItems, addToCart }}>
             {children}
         </CartContext.Provider>
     )

@@ -10,7 +10,7 @@ const ProductCard = ({product}) => {
     <div>
       <div className="container">
 
-      
+       
         <Link to={`/product/${product.id}`}>
         <h2>{product.name}</h2>
       </Link>

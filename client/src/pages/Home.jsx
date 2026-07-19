@@ -7,7 +7,7 @@ const Home = () => {
     <div className="main">{products.map((product)=>{
       return(
       <ProductCard key={product.id} product={product} />
-      )
+      ) 
     })}</div>
   )
 }
