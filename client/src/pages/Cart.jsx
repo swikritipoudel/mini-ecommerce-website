@@ -1,7 +1,7 @@
 import { useCart } from "../context/CartContext";
 
 function Cart(){
-    const {cartItems} = useCart()
+    const {cartItems, addToCart, removeFromCart} = useCart()
 
     return(
         <div className="cont">
@@ -14,10 +14,14 @@ function Cart(){
                 cartItems.map((item,index)=>{
                     return(
                     <div key={index} className="cart">
-                        <img src={item.image} alt="" />
+                        <img src={item.image} alt="" /> 
                         <div className="text">
                         <h3>{item.name}</h3>
                         <p>${item.price}</p>
+                        <button onClick={()=>addToCart(item)}>+</button>
+                        <span> {item.quantity}</span>
+                        <br />
+                        <button onClick={()=>removeFromCart(item.id)}>Remove</button>
                         </div>
                     </div>
                 )})
