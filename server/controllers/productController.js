@@ -14,7 +14,7 @@ async function getProducts(req, res){
 async function createProduct(req,res){{
     try{
         const product = new Product(req.body)
-        const savedProduct = await Product.save()
+        const savedProduct = await product.save()
         res.status(201).json(savedProduct)
     }
 

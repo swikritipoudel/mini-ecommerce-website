@@ -11,7 +11,7 @@ const ProductCard = ({product}) => {
       <div className="container">
 
        
-        <Link to={`/product/${product.id}`}>
+        <Link to={`/product/${product._id}`}>
         <h2>{product.name}</h2>
       </Link>
         <img src={product.image} alt="No image" />
