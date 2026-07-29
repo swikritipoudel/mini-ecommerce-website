@@ -14,11 +14,11 @@ export function CartProvider({children}){
 
     function addToCart(product){
         setcartItems((prev) => {
-        const existing = prev.find((item)=> item.id === product.id)
+        const existing = prev.find((item)=> item._id === product._id)
 
         if(existing){
             return prev.map((item)=>
-            item.id === product.id ?
+            item._id === product._id ?
             {...item, quantity: item.quantity+1}
             :item   
             )
@@ -29,7 +29,7 @@ export function CartProvider({children}){
     }
 
     function removeFromCart(productId){
-        setcartItems((prev)=> prev.filter((item) => item.id!== productId))
+        setcartItems((prev)=> prev.filter((item) => item._id !== productId))
     }
 
     return (

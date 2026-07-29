@@ -10,8 +10,7 @@ export async function getProducts(){
 }
 
 export async function getProductsById(id){
-    const unique = id
-    const response = await fetch(`${API_URL}/${unique}`)
+    const response = await fetch(`${API_URL}/${id}`)
     if(!response.ok){
         throw new Error ('Failed to fetch products')
     }

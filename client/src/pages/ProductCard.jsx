@@ -7,7 +7,7 @@ const ProductCard = ({product}) => {
 
 
   return (
-    <div>
+    <div> 
       <div className="container">
 
        
@@ -25,7 +25,7 @@ const ProductCard = ({product}) => {
    
 
   )
-  console.log(product.name);
 }
 
 export default ProductCard
+

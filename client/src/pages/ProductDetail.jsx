@@ -1,20 +1,13 @@
+import React, { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
-import { products } from "../data/products";
 import { getProductsById } from "../services/productService";
 
 
-
-
-const [product, setProduct] = useState({})
+function ProductDetail(){
 const {id} = useParams()
-// function ProductDetail(){
-//     const {id} = useParams()
-    
-//     const product = products.find((p) => p.id === Number(id))
-
-//     if (!product){
-//         return <h2>Product not found</h2>
-//     }
+const [product, setProduct] = useState(null)
+const [loading, setloading] = useState(true)
+const [error, seterror] = useState(null)
 
 useEffect(() => {
   async function fetchProduct(){
@@ -23,13 +16,20 @@ useEffect(() => {
         setProduct(data)
     }
     catch(error){
-        console.log(error.message)
+        seterror(error.message)
+    }
+
+    finally{
+        setloading(false)
     }
 }
 fetchProduct()
 }, [id])
 
 
+if (loading) return <p>Loading...</p>
+if (error) return <p>Error: {error}</p>
+if (!product) return <p>Product not found!{error}</p>
     
   
     return (
@@ -40,6 +40,7 @@ fetchProduct()
         <p>{product.description}</p>
         </div>
     )
+}
 
 
 export default ProductDetail

@@ -1,7 +1,7 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react'
 import ProductCard from './ProductCard'
 import { getProducts } from '../services/productService'
-// import { products } from '../data/products'
+
 
 const Home = () => {
 
